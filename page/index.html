@@ -18,15 +18,16 @@
     overflow-x: auto;        /* Allow horizontal scroll if text is wider than div */
 }
    body {
+         
             font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
+            background-color:black;
             display: flex;
             flex-direction: column;
             align-items: center;
             padding: 50px;
         }
           h1 {
-            color: blue;
+            color:orange;
           
         }
          textarea {
@@ -43,7 +44,7 @@
             padding: 10px 25px;
             font-size: 16px;
             color: white;
-            background-color: #007bff;
+            background-color: orange;
             border: none;
             border-radius: 5px;
             cursor: pointer;
@@ -51,7 +52,9 @@
         button:hover {
             background-color: #0056b3;
         }
-        
+        label {
+    color: orange;
+      }
     </style>
 </head>
 <body>
@@ -64,8 +67,8 @@
     <br>
     <div>
       <p>Type of Art</p>
-      <input type="radio" id="standard" name="banner" value="standard" checked>
-      <label for="standard">standard</label><br>
+      <input type="radio" id="standard" name="banner" value="standard"  checked>
+      <label for="standard">standard </label><br>
       <input type="radio" id="shadow" name="banner" value="shadow">
       <label for="shadow">shadow</label><br>
       <input type="radio" id="thinkertoy" name="banner" value="thinkertoy">
